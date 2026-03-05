@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="6" fill="#050d1a"/>
+  <circle cx="16" cy="18" r="10" fill="#1e7a3a"/>
+  <circle cx="16" cy="18" r="10" fill="none" stroke="#c8a86e" stroke-width="1.5"/>
+  <!-- Palm tree -->
+  <rect x="15" y="8" width="2" height="9" fill="#5c3a1e" rx="1"/>
+  <ellipse cx="12" cy="9" rx="4" ry="2" fill="#2a9e48" transform="rotate(-20 12 9)"/>
+  <ellipse cx="20" cy="9" rx="4" ry="2" fill="#2a9e48" transform="rotate(20 20 9)"/>
+  <ellipse cx="16" cy="7" rx="4" ry="2" fill="#2a9e48"/>
+  <!-- Water shimmer -->
+  <path d="M6 18 Q16 16 26 18" stroke="#4a90d0" stroke-width="1" fill="none" opacity="0.5"/>
+  <!-- Neon dot -->
+  <circle cx="25" cy="7" r="2" fill="#00f5ff" opacity="0.9"/>
+</svg>
